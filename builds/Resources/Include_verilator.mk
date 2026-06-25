@@ -47,8 +47,9 @@ SIM_EXE_FILE = exe_HW_sim
 #    --x-assign fast    Optimize X value
 #    --x-initial fast   Optimize uninitialized value
 #    --noassert         Disable all assertions
+#    --no-timing        Verilator 5.x: BSV uses #0 zero-delays; ignore timing
 
-VERILATOR_FLAGS = --stats -O3 -CFLAGS -O3 -LDFLAGS -static --x-assign fast --x-initial fast --noassert
+VERILATOR_FLAGS = --stats -O3 -CFLAGS -O3 -LDFLAGS -static --x-assign fast --x-initial fast --noassert --no-timing
 
 # Verilator flags: use the following to include code to generate VCDs
 # Select trace-depth according to your module hierarchy
